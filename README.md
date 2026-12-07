@@ -7,3 +7,5 @@ Heya Eimy / Sonic Here!
 Basically My bio here is Kinda short but, Who cares?!
 
 DNI Sark Kinnies or Lovers.
+
+![]((https://encrypted-tbn0.gstatic.com/https://www.pinterest.com/pin/791859547034643595/))
