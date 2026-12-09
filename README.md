@@ -9,4 +9,4 @@ Basically My bio here is Kinda short but, Who cares?!
 
 DNI Sark or Eimy Kinnies cause I'M EIMY !!
 
-![]((<img src="IMAGE_URL_HERE" alt="Sonic and Amy Rose" width="400">))
+Go check out my wife @Amysbakingshow
