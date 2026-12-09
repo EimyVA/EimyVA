@@ -9,4 +9,4 @@ Basically My bio here is Kinda short but, Who cares?!
 
 DNI Sark or Eimy Kinnies cause I'M EIMY !!
 
-Go check out my wife @Amysbakingshow
+Go check out my wife @AmysBakingShow
