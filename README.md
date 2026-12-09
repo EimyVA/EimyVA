@@ -9,4 +9,4 @@ Basically My bio here is Kinda short but, Who cares?!
 
 DNI Sark or Eimy Kinnies cause I'M EIMY !!
 
-![]((https://www.reddit.com/r/SonicTheHedgejerk/comments/1tiua5f/wtf_is_this/?utm_source=share&utm_medium=mweb3x&utm_name=post_embed&utm_term=1&utm_content=1))
+![]((https://www.instagram.com/p/DP15FC-Et27/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==))
