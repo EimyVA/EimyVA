@@ -19,4 +19,4 @@ Basically My bio here is Kinda short but, Who cares?!
 DNI Sark or Eimy Kinnies cause I'M EIMY !!
 
 
-![]((https://x.com/Piko_Nae/status/2125777760408989730?a=mOuC_i1D7NHoK2N3v3g&s=20))
+![]((https://www.tumblr.com/aleespace-art/834808547493756928/see-youre-natural?source=share))
