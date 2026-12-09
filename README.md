@@ -9,4 +9,4 @@ Basically My bio here is Kinda short but, Who cares?!
 
 DNI Sark or Eimy Kinnies cause I'M EIMY !!
 
-![]((https://www.instagram.com/p/DP15FC-Et27/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==))
+![]((<img src="IMAGE_URL_HERE" alt="Sonic and Amy Rose" width="400">))
