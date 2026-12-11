@@ -1,4 +1,4 @@
-───────────────────── ୨୧ ─────────────────────
+u───────────────────── ୨୧ ─────────────────────
 ⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
@@ -13,7 +13,7 @@
 ️⠀⠀⠀⠀⠀
 
 ㅤ 
-![Sonic Ring](https://pngimg.com/uploads/sonic_hedgehog/sonic_hedgehog_PNG37.png) . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
+![Sonic the Hedgehog](https://githubusercontent.com) . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
 
             ⁺　.⠀ Matt/Eimy , 18+⠀  ⌒₊˚ ❤︎ ⠀ 
                     He   ノ⠀Him .⠀
