@@ -11,4 +11,7 @@ DNI Sark or Eimy Kinnies cause I'M EIMY !!
 
 Taken by Amy <3
 
-(My apologize about my Overthinking and my bipolar)
+(My apologize about my Overthinking and my bipolar).
+
+
+![]((https://assets.pinterest.com/ext/embed.html?id=672021575701059291))
