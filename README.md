@@ -10,3 +10,14 @@
 ️⠀⠀⠀⠀⠀
 
 ───────────────────── ୨୧ ─────────────────────
+
+
+ㅤ 
+🪽     . . .⠀⠀꒰ strawpage here ꒱
+
+            ⁺　.⠀ Matt/Eimy , 18+⠀  ⌒₊˚ ❤︎ ⠀ 
+                    He   ノ⠀Him .⠀
+       ︵  Taken/Married by @AmysBakingShow ilysm <3  .ᐟ 
+                                #SWAG
+
+         Follow me to be moots .ᐟ
