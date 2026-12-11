@@ -9,4 +9,5 @@ Basically My bio here is Kinda short but, Who cares?!
 
 DNI Sark or Eimy Kinnies cause I'M EIMY !!
 
-Single now.
+Taken by Amy <3
+(My apologize about my Overthinking and my bipolar)
