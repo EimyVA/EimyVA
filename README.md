@@ -13,7 +13,12 @@ u───────────────────── ୨୧ ──�
 ️⠀⠀⠀⠀⠀
 
 ㅤ 
-![](https://www.deviantart.com/isabellaexpertartist/art/SonAmy.love-1238006179) . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
+![](<img
+  src="sonic-amy.png"
+  alt="Sonic and Amy hugging fan art"
+  width="1000"
+  height="800"
+/>) . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
 
             ⁺　.⠀ Matt/Eimy , 18+⠀  ⌒₊˚ ❤︎ ⠀ 
                     He   ノ⠀Him .⠀
