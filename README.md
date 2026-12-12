@@ -13,7 +13,7 @@ u───────────────────── ୨୧ ──�
 ️⠀⠀⠀⠀⠀
 
 ㅤ 
-![](<img src="sonic-amy.png" alt="Sonic and Amy hugging fan art" width="1000" height="800"
+![Sonic and Amy hugging fan art](assets/sonic-amy.png)
 />) . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
 
             ⁺　.⠀ Matt/Eimy , 18+⠀  ⌒₊˚ ❤︎ ⠀ 
