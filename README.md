@@ -3,7 +3,7 @@ u───────────────────── ୨୧ ──�
 ⠀⠀⠀⠀⠀
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 
-![](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fthe-sonic-channel-website-and-how-you-can-get-the-most-out-v0-dgcfvjmowzzb1.png%3Fwidth%3D3840%26format%3Dpng%26auto%3Dwebp%26s%3Db9ba7d683f8e6c763b5153a9d7946771de43561e)
+![](https://www.sonicstadium.org/uploads/monthly_2025_12/large.SonicPict-January2026.jpeg.9d68db1eca16f1f29b9da333411ea12b.jpeg)
 
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 ⠀⠀⠀⠀⠀
