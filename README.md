@@ -3,7 +3,7 @@ u───────────────────── ୨୧ ──�
 ⠀⠀⠀⠀⠀
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 
-![](https://sonic-city.net/wp-content/uploads/2026/06/wallpaper_259_sonic_28_pc-scaled.png)
+![](https://sonic-city.net/wp-content/uploads/2026/05/SONICPICT-June-2020-Birthday-Chili-Dog.jpg)
 
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 ⠀⠀⠀⠀⠀
