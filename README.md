@@ -13,7 +13,6 @@ u───────────────────── ୨୧ ──�
 ️⠀⠀⠀⠀⠀
 
 ㅤ 
-![]<img src="sonic-amy.png" alt="Sonic and Amy hugging fan art" width="400" />
 
 . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
 
