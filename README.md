@@ -1,4 +1,4 @@
-![](https://pfps.gg/banner/70294-sonic-zooming-past-sega)
+![](https://discordpfp.gg/banner/storm-birds-blue-cloudy-sky)
 
 ![](https://sonic-city.net/wp-content/uploads/2026/05/SONICPICT-June-2020-Birthday-Chili-Dog.jpg)
 
