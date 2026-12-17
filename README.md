@@ -1,5 +1,5 @@
 
-![](https://static.wikia.nocookie.net/sonic/images/3/32/SFSBExcaliburSonicEventStartPopup.png/revision/latest?cb=20250425063639)
+![](https://static.wikia.nocookie.net/shipping/images/f/f9/Kriselle_by_jxitrash.jpg/revision/latest?cb=20230816023738)
 ️⠀⠀⠀⠀⠀
 
 . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
