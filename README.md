@@ -1,6 +1,5 @@
-![](https://tenor.com/umKeIeqrBlY.gif)
 
-![](https://sonic-city.net/wp-content/uploads/2026/05/SONICPICT-June-2020-Birthday-Chili-Dog.jpg)
+![](https://static.wikia.nocookie.net/sonic/images/3/32/SFSBExcaliburSonicEventStartPopup.png/revision/latest?cb=20250425063639)
 
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 ⠀⠀⠀⠀⠀
