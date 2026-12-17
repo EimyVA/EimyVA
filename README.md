@@ -1,5 +1,5 @@
 
-![](https://static.wikia.nocookie.net/shipping/images/8/8d/Kriselle_Goomyloid_1.jpg/revision/latest?cb=20250610030258)
+![](https://static.zerochan.net/Kriselle.full.4517140.png)
 ️⠀⠀⠀⠀⠀
 
 . . .⠀⠀꒰ #1 Eimy / 2017x / 2011x / Sonic Fictkin ! ꒱
