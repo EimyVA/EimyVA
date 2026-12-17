@@ -6,7 +6,7 @@
 
             ⁺　.⠀ Matt/Eimy , 18+⠀  ⌒₊˚ ❤︎ ⠀ 
                     He   ノ⠀Him .⠀
-       ︵  Taken/Married by @AmysBakingShow ilysm <3  .ᐟ 
+       ︵  Single 00.00.00.   .ᐟ 
                                 #SWAG
 
          Follow me to be moots .ᐟ
