@@ -1,1 +1,1 @@
-![](https://static.wikia.nocookie.net/sonic/images/f/ff/SonicChannel_Valentines2020.jpg/revision/latest?cb=20200214041704)
+![](https://www.pinterest.com/pin/amy-rose-divider--10625749118834630/)
