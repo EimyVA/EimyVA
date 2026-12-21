@@ -1,1 +1,1 @@
-![](https://static.zerochan.net/Amy.Rose.full.4214572.png)
+![](https://static.wikia.nocookie.net/sonic/images/f/ff/SonicChannel_Valentines2020.jpg/revision/latest?cb=20200214041704)
