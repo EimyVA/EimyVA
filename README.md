@@ -1,1 +1,1 @@
-![](https://www.wallpaperflare.com/sonic-sonic-the-hedgehog-amy-rose-sonic-channel-wallpaper-dlvuh)
+![](https://static.zerochan.net/Amy.Rose.full.4214572.png)
