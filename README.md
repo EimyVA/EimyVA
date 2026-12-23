@@ -1,1 +1,1 @@
-![](https://i.pinimg.com/originals/a2/da/de/a2daded15c320149b6887ef29f3eca77.jpg)
+![](https://static.wikia.nocookie.net/shipping/images/4/4b/Beach_I_Guess.jpg/revision/latest?cb=20201031111614)
